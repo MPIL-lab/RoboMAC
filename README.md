@@ -4,8 +4,7 @@
   <a href="https://mpil-lab.github.io/RoboMAC/"><strong>Website</strong></a> ·
   <a href="https://mpil-lab.github.io/RoboMAC/RoboMAC.pdf"><strong>Paper</strong></a> ·
   <a href="https://mpil-lab.github.io/RoboMAC/explore/"><strong>Demos</strong></a> ·
-  <a href="https://mpil-lab.github.io/RoboMAC/docs/"><strong>Data</strong></a> ·
-  <a href="https://mpil-lab.github.io/RoboMAC/benchmark/"><strong>Results</strong></a>
+  <a href="https://mpil-lab.github.io/RoboMAC/docs/"><strong>Data guide</strong></a>
 </p>
 
 ## One state. Twenty actions.
