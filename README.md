@@ -19,7 +19,7 @@ For each of **594 initial setups**, RoboMAC records a real robot executing **20 
 
 The wrist camera shows the gripper closing around a USB drive. The tactile views reveal the contact pattern on each fingertip.
 
-[![USB drive on a conveyor task. Top row shows front RGB, wrist RGB and depth. Bottom row shows thermal and the two tactile views.](assets/sensors.png)](https://mpil-lab.github.io/RoboMAC/#contact)
+[![The robot grasps a USB drive and releases it into a moving pen holder. Top row shows front RGB, wrist RGB and depth. Bottom row shows thermal and the two tactile views.](assets/sensors.webp)](https://mpil-lab.github.io/RoboMAC/#contact)
 
 RoboMAC also records side views, audio and robot state. [Browse recordings](https://mpil-lab.github.io/RoboMAC/explore/) or [compare 20 gripper paths](https://mpil-lab.github.io/RoboMAC/docs/).
 
