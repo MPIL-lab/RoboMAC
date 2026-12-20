@@ -44,10 +44,10 @@ The output is `3.80 s, 2.7 mm`. [Watch the grasp from the wrist camera](https://
 
 | Task | Objective |
 | --- | --- |
-| [Prediction](https://robomac-benchmark.org/benchmark/#prediction) | Predict how the robot and objects move given the initial state and an action sequence. |
-| [Policy evaluation](https://robomac-benchmark.org/benchmark/#policy-evaluation) | Rank eight policies by how often they succeed on the real robot. |
-| [Action selection](https://robomac-benchmark.org/benchmark/#action-selection) | Pick the one successful sequence from five that start in the same state. |
-| [Vision and touch](https://robomac-benchmark.org/benchmark/#vision-and-touch) | Predict what the camera and fingertip sensors will record during manipulation. |
+| Prediction | Predict how the robot and objects move given the initial state and an action sequence. |
+| Policy evaluation | Rank eight policies by how often they succeed on the real robot. |
+| Action selection | Pick the one successful sequence from five that start in the same state. |
+| Vision and touch | Predict what the camera and fingertip sensors will record during manipulation. |
 
 ## Citation
 
